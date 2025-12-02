@@ -1,0 +1,66 @@
+#container{
+    width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    
+}
+.title{
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+.form-group{
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction:column;
+}
+.input-field{
+    padding: 8px;
+    border: 1px solid #999;
+    border-radius: 5px;
+}
+.input-field:focus{
+    border: 2px solid #747d83; 
+    outline: none;
+    box-shadow: 0 0 4px rgba(52, 152, 219, 0.5) ;
+}
+.btn-submit{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background-color: #3498db;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.btn-submit:hover{
+    background-color: #ccc;
+    color: #18679c;
+    transition: 0.2s;
+}
+.form-group:nth-child(2) input{
+    background-color: #f2f2f2;
+}
+.form-group:nth-child(5) input {
+    font-style: italic;
+}
+.form-group:nth-last-child(2) input {
+    color: blue;
+}   
+
+/* l’animation */
+@keyframes transparent {
+  from {
+    opacity: 0;   /* transparent */
+  }
+  to {
+    opacity: 1;   /* visible */
+  }
+}
+
+#container{
+  animation: transparent 0.5s ease-in-out;
+}
